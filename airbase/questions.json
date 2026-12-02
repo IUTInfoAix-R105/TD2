@@ -45,7 +45,7 @@
       "<strong>PILOTE</strong> (<u>NUMPIL</u>, NOMPIL, ADR, SALAIRE)",
       "<strong>AVION</strong> (<u>NUMAV</u>, NOMAV, CAPACITE, LOCALISATION)",
       "<strong>VOL</strong> (<u>NUMVOL</u>, <em>NUMPIL#</em>, <em>NUMAV#</em>, VILLE_DEP, VILLE_ARR)",
-      "<strong>FORMATION</strong> (<u>NUMPIL</u>, <u>DATE</u>, APPRECIATION, <em>TYPE_F#</em>)",
+      "<strong>FORMATION</strong> (<u>NUMPIL, DATE</u>, APPRECIATION, <em>TYPE_F#</em>)",
       "<strong>STAGE</strong> (<u>TYPE_F</u>, NOMAV, CATEGORIE)"
     ]
   },
