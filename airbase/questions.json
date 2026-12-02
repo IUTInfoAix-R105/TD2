@@ -45,7 +45,7 @@
       "<strong>PILOTE</strong> (<u>NUMPIL</u>, NOMPIL, ADR, SALAIRE)",
       "<strong>AVION</strong> (<u>NUMAV</u>, NOMAV, CAPACITE, LOCALISATION)",
       "<strong>VOL</strong> (<u>NUMVOL</u>, <em>NUMPIL#</em>, <em>NUMAV#</em>, VILLE_DEP, VILLE_ARR)",
-      "<strong>FORMATION</strong> (<u>NUMPIL, DATE</u>, APPRECIATION, <em>TYPE_F#</em>)",
+      "<strong>FORMATION</strong> (<u><em>NUMPIL#</em>, DATE</u>, APPRECIATION, <em>TYPE_F#</em>)",
       "<strong>STAGE</strong> (<u>TYPE_F</u>, NOMAV, CATEGORIE)"
     ]
   },
@@ -191,7 +191,7 @@
           "type": "question",
           "id": "q9",
           "num": "9",
-          "statement": "Quels sont les noms et adresses des pilotes ayant reçu des formations sur, au moins, les mêmes appareils que le pilote 104 ?",
+          "statement": "Quels sont les noms et adresses des pilotes ayant reçu des formations sur, au moins, les mêmes appareils que le pilote 104 (celui-ci compris) ?",
           "expectedCols": 2,
           "expectedRows": 2,
           "expectedLabel": "2 attributs, 2 tuples",
