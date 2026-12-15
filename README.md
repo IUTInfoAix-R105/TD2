@@ -1,4 +1,4 @@
-# R1.05 - TD2 : langage algébrique
+# R1.05 - TD2 - Concepts relationnels et langage algébrique
 
 TD de bases de données de l'IUT d'Aix-Marseille (ressource R1.05, Introduction aux bases de données et SQL).
 
